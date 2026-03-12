@@ -1,3 +1,5 @@
+
+<img width="1078" height="1033" alt="Shape Clicker Logo" src="https://github.com/user-attachments/assets/8ca65cf2-607e-459c-b66b-84fad1d406e0" />
 ## Welcome to the Shape-Clicker-Demo wiki!
 **This wiki explains the full blown tutorial from start to end and do all the features plus hidden inspecting features you can use.**                                                      
                                                                                                                                                                                               
