@@ -36,4 +36,4 @@ __________
 * xeno-weaver.png
 ***
 ## **Logo**
-<img width="1078" height="1033" alt="Shape Clicker Logo" src="https://github.com/user-attachments/assets/7a4042ce-c67f-47ff-825c-b8b9ef7774ec" />
+![SHAPE CLICKER](<images/Shape Clicker Logo.png>)
